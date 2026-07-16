@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p \"f:/AI开发/LangChainRAG项目/backend/app/api\" \"f:/AI开发/LangChainRAG项目/backend/app/core\" \"f:/AI开发/LangChainRAG项目/backend/app/models\" \"f:/AI开发/LangChainRAG项目/backend/app/schemas\" \"f:/AI开发/LangChainRAG项目/backend/app/services\" \"f:/AI开发/LangChainRAG项目/backend/app/rag\" \"f:/AI开发/LangChainRAG项目/backend/app/tasks\" \"f:/AI开发/LangChainRAG项目/backend/alembic/versions\" \"f:/AI开发/LangChainRAG项目/frontend/src/pages\" \"f:/AI开发/LangChainRAG项目/frontend/src/components\" \"f:/AI开发/LangChainRAG项目/frontend/src/stores\" \"f:/AI开发/LangChainRAG项目/frontend/src/api\" \"f:/AI开发/LangChainRAG项目/frontend/src/hooks\" \"f:/AI开发/LangChainRAG项目/frontend/src/utils\" \"f:/AI开发/LangChainRAG项目/frontend/public\" \"f:/AI开发/LangChainRAG项目/data/uploads\")",
+      "Bash(pip --version)",
+      "Bash(npm --version)",
+      "Bash(docker --version)",
+      "Bash(psql --version)",
+      "Bash(redis-cli --version)",
+      "Bash(pg_isready)",
+      "Bash(pip install *)",
+      "Bash(uvicorn app.main:app --reload --host 0.0.0.0 --port 8000)",
+      "Bash(sleep 15 && tail -10 /c/Users/36203/AppData/Local/Temp/claude/f--AI---LangChainRAG--/39451720-a0fe-451e-95f2-7ebe1ded3318/tasks/bowhgpo5x.output 2>&1)",
+      "Read(//c/Users/36203/AppData/Local/Temp/claude/f--AI---LangChainRAG--/39451720-a0fe-451e-95f2-7ebe1ded3318/tasks/**)",
+      "Bash(npx tsc *)",
+      "Bash(tail -20 /c/Users/36203/AppData/Local/Temp/claude/f--AI---LangChainRAG--/39451720-a0fe-451e-95f2-7ebe1ded3318/tasks/bilth3khu.output 2>&1)",
+      "Bash(curl -s http://localhost:8000/openapi.json)",
+      "Bash(python -c ' *)"
+    ],
+    "additionalDirectories": [
+      "f:\\AI开发\\LangChainRAG项目\\backend\\app"
+    ]
+  }
+}
